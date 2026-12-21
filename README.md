@@ -1,6 +1,6 @@
 # Hi, I'm Jason 👋
 
-🛠️ **One tool** | 📚 **Reading material** | 🧭 **Many domains**
+🛠️ **Practical tools** | 📚 **Reading material** | 🧭 **Many domains**
 
 我写可运行的工具，也写可以读的材料。
 
@@ -17,6 +17,7 @@
 
 ## Start Here
 
+- 📹 **[hik-camera-console](https://github.com/estelledc/hik-camera-console)** - 零依赖海康球机本地 Web 控制台与 Agent 友好 JSON CLI（RTSP + ISAPI）
 - 🖱️ **[windows-hot-corners](https://github.com/estelledc/windows-hot-corners)** - macOS 式触发角：右上角任务视图，右下角关闭显示器
 - 🧭 **[zero-to-ai](https://github.com/estelledc/zero-to-ai)** - 中文 AI 编程教程站 · 59 篇实践库
 - 🤖 **[embodied-ai-reading-station](https://github.com/estelledc/embodied-ai-reading-station)** - 具身智能 · 22 章 + 202 篇论文笔记
@@ -28,6 +29,7 @@
 
 ### 工具
 
+- 📹 **[hik-camera-console](https://github.com/estelledc/hik-camera-console)** - 零依赖海康球机本地 Web 控制台与 Agent 友好 JSON CLI（RTSP + ISAPI）
 - 🖱️ **[windows-hot-corners](https://github.com/estelledc/windows-hot-corners)** - macOS 式触发角：右上角任务视图，右下角关闭显示器
 
 ### 系统设计
