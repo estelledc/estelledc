@@ -18,6 +18,7 @@
 ## Start Here
 
 - 📹 **[hik-camera-console](https://github.com/estelledc/hik-camera-console)** - 零依赖海康球机本地 Web 控制台与 Agent 友好 JSON CLI（RTSP + ISAPI）
+- 🎥 **[obsbot-camera-console](https://github.com/estelledc/obsbot-camera-console)** - 免装官方软件的 OBSBOT USB 云台摄像头本地 Web 控制台与 Agent 友好 JSON CLI（UVC + 私有扩展协议）
 - 🖱️ **[windows-hot-corners](https://github.com/estelledc/windows-hot-corners)** - macOS 式触发角：右上角任务视图，右下角关闭显示器
 - 🧭 **[zero-to-ai](https://github.com/estelledc/zero-to-ai)** - 中文 AI 编程教程站 · 59 篇实践库
 - 🤖 **[embodied-ai-reading-station](https://github.com/estelledc/embodied-ai-reading-station)** - 具身智能 · 22 章 + 202 篇论文笔记
@@ -30,6 +31,7 @@
 ### 工具
 
 - 📹 **[hik-camera-console](https://github.com/estelledc/hik-camera-console)** - 零依赖海康球机本地 Web 控制台与 Agent 友好 JSON CLI（RTSP + ISAPI）
+- 🎥 **[obsbot-camera-console](https://github.com/estelledc/obsbot-camera-console)** - 免装官方软件的 OBSBOT USB 云台摄像头本地 Web 控制台与 Agent 友好 JSON CLI（UVC + 私有扩展协议）
 - 🖱️ **[windows-hot-corners](https://github.com/estelledc/windows-hot-corners)** - macOS 式触发角：右上角任务视图，右下角关闭显示器
 
 ### 系统设计
